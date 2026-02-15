@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Shahrooz Shahparnia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-name">SHAHROOZ SHAHPARNIA</a>
+      <p class="site-tagline">PREMIUM FINE ART PHOTOGRAPHY</p>
+    </div>
+    <nav class="nav">
+      <ul class="nav-links">
+        <li><a href="galleries.html">THE COLLECTION</a></li>
+        <li><a href="prints.html">PRINTS & FRAMING</a></li>
+        <li><a href="mockups.html">PRINT MOCKUPS</a></li>
+        <li><a href="workshops.html">WORKSHOPS & LESSONS</a></li>
+        <li><a href="articles.html">ARTICLES</a></li>
+        <li><a href="news.html">NEWS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="search.html">SEARCH</a></li>
+        <li><a href="index.html#exhibitions">EXHIBITIONS</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="page-section">
+        <h2 class="page-title">CONTACT SHAHROOZ SHAHPARNIA</h2>
+        <p class="page-intro">Please contact me using the form below or by sending an email to <a href="mailto:info@example.com" class="text-link">info@example.com</a>.</p>
+        <form class="form-block" action="#" method="post" aria-label="Contact form">
+          <label class="form-label">Your Name:</label>
+          <input type="text" name="name" class="form-input" required />
+          <label class="form-label">Your Email Address:</label>
+          <input type="email" name="email" class="form-input" required />
+          <label class="form-label">Your Message:</label>
+          <textarea name="message" class="form-textarea" rows="6" required></textarea>
+          <button type="submit" class="btn btn-blue">Send</button>
+        </form>
+      </section>
+
+      <section class="page-section">
+        <h2 class="page-title">SUBSCRIBE TO MY NEWSLETTER</h2>
+        <form class="form-block subscribe-block" action="#" method="post" aria-label="Newsletter signup">
+          <label class="form-label">Email Address</label>
+          <input type="email" name="email" class="form-input" required />
+          <p class="subscribe-question">Which mailing list would you like to subscribe to?</p>
+          <label class="subscribe-option"><input type="checkbox" name="list" value="prints" /> Print Discounts & Exhibitions</label>
+          <label class="subscribe-option"><input type="checkbox" name="list" value="workshops" /> Workshops, Tutorials, and How-To Articles</label>
+          <button type="submit" class="btn btn-blue">Subscribe</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -28,6 +28,9 @@
     });
   });
 
-  document.querySelector('.subscribe-form')?.addEventListener('submit', function (e) { e.preventDefault(); });
-  document.querySelector('.search-form')?.addEventListener('submit', function (e) { e.preventDefault(); });
+  document.querySelectorAll('form').forEach(function (form) {
+    if (form.getAttribute('action') === '#') {
+      form.addEventListener('submit', function (e) { e.preventDefault(); });
+    }
+  });
 })();
